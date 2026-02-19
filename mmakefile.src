@@ -1,0 +1,9 @@
+# $Id$
+
+include $(TOP)/config/make.cfg
+
+FLARENGINE_EXEDIR := $(AROS_CONTRIB)/Games/Rpg/Flare
+
+#MM- aros-flare-game : aros-flare-engine aros-flare-game-copyfiles
+
+%copy_dir_recursive mmake=aros-flare-game-copyfiles src=$(SRCDIR)/$(CURDIR)/mods/. dst=$(FLARENGINE_EXEDIR)/mods/
